@@ -17,6 +17,25 @@ main menu, options, in-game, high-score, closing credits, etc.
 For any of the screens you have noted, describe the details. Be particular about the
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
+Title Screen:
+
+At the title screen the title music will start playing immediately once the player loads in. the player will from here be able to navigate to the game, or options and even quit if they decided. There will not be much player interaction on this page other then clicking buttons to navigate to different sections of the game.
+
+Preparation screen:
+
+This screen will have the user prepare where there battleships are and which direction they are facing. the games real background music will start playing at this point. the player will first need to click on a grid section in order to place there ship at that location, then once this has been done they can right click to rotate the ship respective of the grid at 90 degrees. after all ships have been placed a small 10 second timer will trigger and the game will begin shortly after it hits 0.
+
+Win lose screen:
+
+this screen will be prompted by the user winning or losing, it will display "you win" in big letters if you win and "you lose" if you lose. it will also play music relevant to winning and losing. from this screen the player will either have the option to start again or quit
+
+Battle screen:
+
+this is the screen where the two players battle, the player can only see his ships on the grid unless one of the enemy ships has been hit by on of his projectiles, then an X will appear in that location until each section of the ship has been hit, then it will appear for the other player as being destroyed. there will also be a pause button in this screen if the player needs a break. Furthermore the grid will have coordinates, for example, A8 or D17.
+
+High Scores Screen:
+
+the high score screen will display a list of high scores from all previous battles. it will be displayed at the end of every game or can be brought up from the main menu 
 
 ## Gameplay
 Describe the mechanics or rules of the game. For example, what is the result of a
