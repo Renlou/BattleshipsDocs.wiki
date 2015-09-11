@@ -5,13 +5,14 @@ Note who is in your team and the title of the game.
 Team consists of three members: Rubens Lourenco, Luke Badawy, Nicole Mitrov, and the title of the game is Battleships
 
 ## Overview of the gameplay.
-A very short description of the story (a few sentences), target platform, visual style
-and audio style.
+Battleships is all about a constant sea battle between massive destructive ships. The war has been getting more and more intense throughout the years and it’s up to the players to put an end to it. Facing another player or the computer, the user will be able to use instincts and luck in order to win. 
+
+Target Platform: PC
+
+The visual style follows arcade graphics, with focus on slick, simple sprites. The sounds are simple, but punchy enough to give the player some sense of immersion. The explosions and water sounds are a big part of the game and take priority over any other sound.
 
 ## Game screens and flow.
-Show the basic screens of the game and how a player can get between each. (See
-the Notes at the end of this document.) For example, show the intro/splash screen,
-main menu, options, in-game, high-score, closing credits, etc.
+[[images/flowchart.png]]
 
 ## User Interface
 For any of the screens you have noted, describe the details. Be particular about the
