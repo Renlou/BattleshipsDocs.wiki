@@ -1,7 +1,6 @@
 # Welcome to the BattleshipsDocs wiki!
 
 ## Team and Title Details
-Note who is in your team and the title of the game.
 Team consists of three members: Rubens Lourenco, Luke Badawy, Nicole Mitrov, and the title of the game is Battleships
 
 ## Overview of the gameplay.
