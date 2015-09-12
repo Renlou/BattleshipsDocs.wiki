@@ -14,9 +14,6 @@ The visual style follows arcade graphics, with focus on slick, simple sprites. T
 [[images/flowchart.png]]
 
 ## User Interface
-For any of the screens you have noted, describe the details. Be particular about the
-in-game interaction the player does. Note visual changes and sounds that would be
-played.
 Title Screen:
 
 At the title screen the title music will start playing immediately once the player loads in. the player will from here be able to navigate to the game, or options and even quit if they decided. There will not be much player interaction on this page other then clicking buttons to navigate to different sections of the game.
